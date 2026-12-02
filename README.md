@@ -13,4 +13,4 @@ Open [http://localhost:3000](http://localhost:3000), then:
 
 - Home: headphones scroll-orbit, then earbuds turntable
 - [http://localhost:3000/headphones]
-- [http://localhost:3000/earbuds](http://localhost:3000
+- [http://localhost:3000/earbuds](http://localhost:3000.)
