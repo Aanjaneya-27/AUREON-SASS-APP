@@ -12,4 +12,3 @@ npm run dev
 Open [http://localhost:3000](http://localhost:3000), then:
 
 - Home: headphones scroll-orbit, then earbuds turntable
-- [http://localhost:30
