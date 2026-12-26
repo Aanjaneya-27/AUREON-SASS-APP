@@ -9,6 +9,6 @@ npm install
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000), then:-
+Open [http://localhost:3000](http://localhost:3000), then:-\
 
-- Home: headphones scroll-orbit then earbuds.
+- Home: headphones scroll-orbit then earbuds
